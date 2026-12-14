@@ -1,0 +1,31 @@
+Virtual machines
+
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+
+Logs and temporary files
+
+*.log
+*.tmp
+*.bak
+
+Sensitive configuration
+
+.env
+*.secret
+credentials.txt
+passwords.txt
+
+OS files
+
+.DS_Store
+Thumbs.db
+
+Editors
+
+.vscode/
+.idea/
