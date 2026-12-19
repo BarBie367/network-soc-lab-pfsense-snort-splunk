@@ -96,6 +96,34 @@ infrastructure and ending with security detection and incident
 investigations. Sections marked as planned will be updated with evidence
 (screenshots, queries and incident reports) as each phase is completed.
 
+
+### Progress update — 17–19 December 2026
+
+- Installed pfSense CE 2.9.2 in VirtualBox. WAN uses DHCP through
+  VirtualBox NAT (`10.0.2.15/24`); LAN is `192.168.1.1/24` on the
+  VirtualBox internal network `soc-lab-lan`, with a DHCP pool of
+  `192.168.1.100–199`.
+- Created and installed the Windows 10 endpoint
+  `Windows-Endpoint-SOC-Lab` (4 GB RAM, 2 CPU, 50 GB disk) with a
+  single network adapter on `soc-lab-lan`, so all endpoint traffic
+  passes through pfSense.
+- Completed the pfSense initial setup wizard from the Windows endpoint
+  at `https://192.168.1.1`, including the `Europe/Warsaw` time zone.
+  "Block RFC1918 Private Networks" is disabled on WAN because the
+  pfSense WAN sits behind VirtualBox NAT with a private address.
+- Verified connectivity: Windows received `192.168.1.100` from pfSense
+  DHCP with gateway `192.168.1.1`, ping to the gateway returned 4/4
+  replies with 0% loss, and the lease is visible under
+  Status → DHCP Leases.
+- Troubleshooting note: the endpoint initially had its adapter set to
+  NAT instead of the internal network, so it could not reach the lab
+  LAN. Switching Adapter 1 to Internal Network `soc-lab-lan` and
+  renewing the DHCP lease (`ipconfig /release`, `ipconfig /renew`)
+  fixed it.
+- Snapshots taken before the next phase: `pfSense-clean-install`,
+  `pfSense-configured-2026-12-19` and `windows-clean-install`.
+- Next step: Snort IDS on the LAN segment.
+
 # Disclaimer
 This project is intended for educational purposes and authorized security
 testing only. All attack simulations will be performed within an isolated
