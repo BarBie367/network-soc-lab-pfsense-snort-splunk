@@ -5,12 +5,9 @@ The lab integrates a pfSense firewall with the Snort IDS package running on the 
 # Project Overview
 This project builds a virtual Security Operations Center (SOC) environment
 for network security monitoring, threat detection and incident investigation.
-The lab integrates a pfSense firewall, Snort 3 Intrusion Detection System
-(IDS), Splunk Enterprise SIEM and Windows endpoint monitoring with Sysmon.
+The lab integrates a pfSense firewall, Snort Intrusion Detection System (IDS), Splunk Enterprise SIEM and Windows endpoint monitoring with Sysmon.
 Kali Linux generates controlled security testing scenarios.
-The main goal is to simulate the work of a Junior SOC Analyst: collecting
-security telemetry, detecting suspicious activity, investigating alerts and
-mapping findings to the MITRE ATT&CK framework.
+The main goal is to simulate the work of a Junior SOC Analyst: collecting security telemetry, detecting suspicious activity, investigating alerts and mapping findings to the MITRE ATT&CK framework.
 
 # Objectives
 - Build a virtual network infrastructure with pfSense.
