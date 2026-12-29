@@ -1,7 +1,6 @@
 # Network SOC Lab — pfSense, Snort and Splunk
 
-Network SOC lab with pfSense, Snort, Splunk and Windows/Sysmon for attack
-detection, alert triage and MITRE ATT&CK mapping.
+The lab integrates a pfSense firewall with the Snort IDS package running on the LAN interface, Splunk Enterprise SIEM and Windows endpoint monitoring with Sysmon.
 
 # Project Overview
 This project builds a virtual Security Operations Center (SOC) environment
@@ -27,15 +26,14 @@ mapping findings to the MITRE ATT&CK framework.
 - Document incidents and investigation findings.
 
 # Technologies and Tools
-pfSense            - Firewall, routing and network segmentation
-Snort 3            - Network Intrusion Detection System
-Ubuntu Server      - Snort IDS sensor
-Splunk Enterprise  - SIEM, log analysis and dashboards
-Windows 10         - Monitored endpoint
-Sysmon             - Endpoint telemetry and process monitoring
-Kali Linux         - Controlled attack simulation
-VirtualBox         - Virtualization platform
-MITRE ATT&CK       - Attack technique classification
+pfSense                    - Firewall, routing and network segmentation
+Snort (pfSense package)    - Network Intrusion Detection System
+Splunk Enterprise          - SIEM, log analysis and dashboards
+Windows 10                 - Monitored endpoint
+Sysmon                     - Endpoint telemetry and process monitoring
+Kali Linux                 - Controlled attack simulation
+VirtualBox                 - Virtualization platform
+MITRE ATT&CK               - Attack technique classification
 
 # Lab Architecture
 - Kali Linux generates controlled security testing traffic.
