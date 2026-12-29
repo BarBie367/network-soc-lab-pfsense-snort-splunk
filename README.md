@@ -7,8 +7,7 @@ This project builds a virtual Security Operations Center (SOC) environment
 for network security monitoring, threat detection and incident investigation.
 The lab integrates a pfSense firewall, Snort 3 Intrusion Detection System
 (IDS), Splunk Enterprise SIEM and Windows endpoint monitoring with Sysmon.
-Kali Linux generates controlled security testing scenarios, while Ubuntu
-Server hosts the Snort IDS sensor.
+Kali Linux generates controlled security testing scenarios.
 The main goal is to simulate the work of a Junior SOC Analyst: collecting
 security telemetry, detecting suspicious activity, investigating alerts and
 mapping findings to the MITRE ATT&CK framework.
@@ -16,7 +15,7 @@ mapping findings to the MITRE ATT&CK framework.
 # Objectives
 - Build a virtual network infrastructure with pfSense.
 - Configure firewall rules and network segmentation.
-- Deploy Snort 3 as a Network Intrusion Detection System.
+- Deploy Snort as a Network Intrusion Detection System.
 - Monitor Windows endpoint activity with Sysmon.
 - Collect and centralize security logs in Splunk.
 - Develop detection queries in Splunk Search Processing Language (SPL).
@@ -37,8 +36,7 @@ MITRE ATT&CK               - Attack technique classification
 
 # Lab Architecture
 - Kali Linux generates controlled security testing traffic.
-- pfSense provides firewall functionality, routing and network segmentation.
-- Ubuntu Server + Snort 3 monitors network traffic and generates intrusion alerts.
+- pfSense + Snort package monitors LAN traffic and generates intrusion alerts.
 - Windows 10 + Sysmon provides endpoint security telemetry.
 - Splunk Enterprise collects, searches and analyzes security events.
 
@@ -48,7 +46,7 @@ centralized monitoring and investigation.
 # Detection Scenarios
 Scenario       Detection Source     MITRE ATT&CK
 
-Network port scanning               Snort 3                T1046 - Network Service Discovery
+Network port scanning               Snort                  T1046 - Network Service Discovery
 Failed authentication attempts      Windows Event Logs     T1110 — Brute Force
 Suspicious PowerShell execution     Sysmon                 T1059.001 — PowerShell
 Suspicious network connections      Snort / Sysmon         Mapped after observation
