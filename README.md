@@ -129,3 +129,10 @@ This project is intended for educational purposes and authorized security
 testing only. All attack simulations will be performed within an isolated
 virtual lab environment. No unauthorized systems or networks will be
 targeted.
+
+### Progress update — 21 and 29 December 2026
+
+- Installed the Snort package (4.1.11) on pfSense and enabled the free GPLv2 Community and ET Open rule sets.
+- Configured Snort on the LAN interface (`SOC Lab LAN IDS`) in IDS mode — alerting only, blocking disabled — with alerts sent to the system log.
+- Added a custom ICMP test rule (`sid:1000001`) and validated detection with a controlled ping from the Windows endpoint (`192.168.1.100`): the `SOC LAB ICMP test` alert appeared in the Snort Alerts tab.
+- Next step: forward pfSense/Snort logs via syslog to Splunk and build an alert triage dashboard.
