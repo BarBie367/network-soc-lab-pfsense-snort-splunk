@@ -37,7 +37,7 @@ MITRE ATT&CK               - Attack technique classification
 - Windows 10 + Sysmon provides endpoint security telemetry.
 - Splunk Enterprise collects, searches and analyzes security events.
 
-Security logs from the lab components will be forwarded to Splunk for
+Security logs from the lab components are forwarded to Splunk for
 centralized monitoring and investigation.
 
 # Detection Scenarios
@@ -55,7 +55,7 @@ All scenarios will be performed in an isolated virtual environment.
 # Splunk SIEM
 
 Planned functionality:
-- Centralized log collection.
+- Centralized log collection done for pfSense/Snort syslog.
 - Security event analysis.
 - SPL detection queries.
 - Alert investigation.
