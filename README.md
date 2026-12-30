@@ -124,6 +124,13 @@ investigations. Sections marked as planned will be updated with evidence
 - Added a custom ICMP test rule (`sid:1000001`) and validated detection with a controlled ping from the Windows endpoint (`192.168.1.100`): the `SOC LAB ICMP test` alert appeared in the Snort Alerts tab.
 - Next step: forward pfSense/Snort logs via syslog to Splunk and build an alert triage dashboard.
 
+### Progress update — 30 December 2026
+
+- Built a dedicated Splunk VM (Ubuntu Server, `192.168.1.10`) on the internal `soc-lab-lan` network and installed Splunk Enterprise.
+- Forwarded pfSense system logs (including Snort IDS alerts) via remote syslog (UDP 1514) to Splunk.
+- Validated end-to-end detection: a controlled ping from the Windows endpoint (`192.168.1.100`) generated the `SOC LAB ICMP test` alert (SID 1000001), visible in both pfSense and Splunk.
+- Next step: alert triage dashboard (alerts over time, top signatures, source/destination).
+
 # Disclaimer
 This project is intended for educational purposes and authorized security
 testing only. All attack simulations will be performed within an isolated
