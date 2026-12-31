@@ -2,6 +2,10 @@
 
 The lab integrates a pfSense firewall with the Snort IDS package running on the LAN interface, Splunk Enterprise SIEM and Windows endpoint monitoring with Sysmon.
 
+**[Network SOC Lab — pfSense, Snort and Splunk](https://github.com/BarBie367/network-soc-lab-pfsense-snort-splunk)**
+  Virtual SOC lab with pfSense firewall, Snort IDS, Windows 10 endpoint and Splunk SIEM on a dedicated Ubuntu VM. End-to-end detection pipeline working:
+  Snort alerts forwarded via syslog to Splunk, with a triage dashboard (alerts over time, recent alerts, top signatures) and MITRE ATT&CK mapping.
+
 # Project Overview
 This project builds a virtual Security Operations Center (SOC) environment
 for network security monitoring, threat detection and incident investigation.
