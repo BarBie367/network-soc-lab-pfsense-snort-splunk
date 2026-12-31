@@ -136,6 +136,7 @@ investigations. Sections marked as planned will be updated with evidence
 - Built the first Splunk triage dashboard (`SOC Lab Triage`) with two panels: alerts over time (column chart) and recent alerts (table with time, host, source and raw event).
 - Validated the dashboard with fresh controlled pings from the Windows endpoint; Snort alerts are visible as peaks on the chart and as individual events for triage.
 - Next step: field extraction for signature and source/destination addresses, then a top-signatures panel.
+- Added regex field extraction (`sid`, `signature`, `src_ip`, `dst_ip`) and a Top signatures panel to the dashboard.
 
 # Disclaimer
 This project is intended for educational purposes and authorized security
