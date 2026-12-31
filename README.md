@@ -131,6 +131,12 @@ investigations. Sections marked as planned will be updated with evidence
 - Validated end-to-end detection: a controlled ping from the Windows endpoint (`192.168.1.100`) generated the `SOC LAB ICMP test` alert (SID 1000001), visible in both pfSense and Splunk.
 - Next step: alert triage dashboard (alerts over time, top signatures, source/destination).
 
+### Progress update — 31 December 2026
+
+- Built the first Splunk triage dashboard (`SOC Lab Triage`) with two panels: alerts over time (column chart) and recent alerts (table with time, host, source and raw event).
+- Validated the dashboard with fresh controlled pings from the Windows endpoint; Snort alerts are visible as peaks on the chart and as individual events for triage.
+- Next step: field extraction for signature and source/destination addresses, then a top-signatures panel.
+
 # Disclaimer
 This project is intended for educational purposes and authorized security
 testing only. All attack simulations will be performed within an isolated
